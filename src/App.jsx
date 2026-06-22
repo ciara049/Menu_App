@@ -1,13 +1,11 @@
-
-import './App.css'
-import EventPlanner from './Components/EventPlanner'
+import Menu from "./components/Menu";
 
 function App() {
   return (
- <>
- <EventPlanner/>
- </>
-  )
+    <div>
+      <Menu />
+    </div>
+  );
 }
 
-export default App
+export default App;

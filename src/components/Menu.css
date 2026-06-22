@@ -1,0 +1,58 @@
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  font-family: Arial;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  flex: 2;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  background: white;
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.qty-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.qty-box button {
+  padding: 5px 10px;
+}
+
+button {
+  cursor: pointer;
+  padding: 6px 10px;
+  margin-top: 5px;
+}
+
+.cart {
+  flex: 1;
+  border-left: 2px solid #ddd;
+  padding-left: 15px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+}
